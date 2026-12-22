@@ -1,0 +1,50 @@
+font:15px/1.5 Arial, Helvetica, sans-serif;
+
+<link rel="stylsheet" href="./css/style.css">
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Web Page</title>
+    <!-- Link to CSS file inside the css folder -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Hello World</h1>
+    <p>This is styled using an external CSS file.</p>
+</body>
+</html>
+
+background-color: #ffffff;
+font-family: Arial, sans-serif
+
+ padding:0;
+ margin:0;
+
+.container{
+  width:80%
+  margin:auto;
+  overflow:hidden;
+
+header{
+  background:#35424a;
+  color: #ffffff;
+
+
+/* Global */
+
+}
+
+/* Header **/
+
+}
+
+https://www.youtube.com/watch?v=axbFaBg1L-k  ----- good for Margin and Padding
+
+https://atoz.amazon.work/en-us/jobs/hiring-process --- Practise Interview
+
+https://www.amazon.com/dp/B000RQ5N40?tag=smgglusdsadts-20&ref=&adgrpid=197592657356&hvpone=&hvptwo=&hvadid=812901568761&hvpos=&hvnetw=s&hvrand=11836899143181718880&hvqmt=a&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9027657&hvtargid=kwl-2484167636399&hvext=373704125724&hvcampaign=23936930079&hydadcr=12243_13715794_2515136&mcid=&hvocijid=11836899143181718880--&hvexpln=0&language=en_US&th=1
+https://help.axis.com/en-us/axis-a1810-b#door-connector
+https://www.youtube.com/watch?v=lNIQWGaKvgg
+https://www.youtube.com/watch?v=_OdZlpOy3Lk-------HID Wiring.
